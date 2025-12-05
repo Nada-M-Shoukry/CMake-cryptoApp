@@ -1,0 +1,9 @@
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/CMakeFiles/output.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/caesar_build/CMakeFiles/caesar_lib.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/caesar_build/CMakeFiles/edit_cache.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/caesar_build/CMakeFiles/rebuild_cache.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/xor_build/CMakeFiles/xor_lib.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/xor_build/CMakeFiles/edit_cache.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/xor_build/CMakeFiles/rebuild_cache.dir

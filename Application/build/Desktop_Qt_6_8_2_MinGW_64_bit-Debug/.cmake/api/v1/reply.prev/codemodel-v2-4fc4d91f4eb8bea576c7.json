@@ -1,0 +1,113 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "caesar_build",
+					"jsonFile" : "directory-caesar_build-Debug-09fd63f627142420d55d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Modules/caesar_cipher",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "xor_build",
+					"jsonFile" : "directory-xor_build-Debug-94d168c8caa85bb0fa01.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Modules/xor_cipher",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "cmake_project",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "caesar_lib::@f79a1d409fc95ab4a676",
+					"jsonFile" : "target-caesar_lib-Debug-98084359a3106f8777a7.json",
+					"name" : "caesar_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "output::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-output-Debug-0356149557ee206c8a4c.json",
+					"name" : "output",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "xor_lib::@af63e35108e8fde40f58",
+					"jsonFile" : "target-xor_lib-Debug-f40d178b9fe09f678536.json",
+					"name" : "xor_lib",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug",
+		"source" : "D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Application"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

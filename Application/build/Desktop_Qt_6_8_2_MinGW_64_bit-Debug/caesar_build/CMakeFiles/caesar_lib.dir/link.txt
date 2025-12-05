@@ -1,0 +1,2 @@
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc ..\libs\libcaesar_lib.a CMakeFiles/caesar_lib.dir/src/caesar_decrypt.c.obj CMakeFiles/caesar_lib.dir/src/caesar_encrypt.c.obj
+C:\Qt\Tools\mingw1310_64\bin\ranlib.exe ..\libs\libcaesar_lib.a

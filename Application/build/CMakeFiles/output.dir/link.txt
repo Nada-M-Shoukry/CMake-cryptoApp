@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/output.dir/app.c.o -o bin/output  -Wl,-rpath,"/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/libs" libs/libcaesar_lib.a libs/libxor_lib.so 

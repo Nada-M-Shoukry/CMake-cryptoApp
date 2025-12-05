@@ -1,0 +1,3 @@
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Modules/xor_cipher/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/CMakeFiles/xor_lib.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Modules/xor_cipher/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Modules/xor_cipher/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir

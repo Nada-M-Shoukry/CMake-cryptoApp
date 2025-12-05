@@ -1,0 +1,9 @@
+/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/CMakeFiles/output.dir
+/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/CMakeFiles/edit_cache.dir
+/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/CMakeFiles/rebuild_cache.dir
+/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/caesar_build/CMakeFiles/caesar_lib.dir
+/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/caesar_build/CMakeFiles/edit_cache.dir
+/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/caesar_build/CMakeFiles/rebuild_cache.dir
+/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/xor_build/CMakeFiles/xor_lib.dir
+/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/xor_build/CMakeFiles/edit_cache.dir
+/mnt/d/Linux administration Diploma/Linux_project/part2/CMake/Project/Application/build/xor_build/CMakeFiles/rebuild_cache.dir

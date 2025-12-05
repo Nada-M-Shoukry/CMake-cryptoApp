@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../libs/libcaesar_lib.a CMakeFiles/caesar_lib.dir/src/caesar_decrypt.c.o CMakeFiles/caesar_lib.dir/src/caesar_encrypt.c.o
+/usr/bin/ranlib ../libs/libcaesar_lib.a

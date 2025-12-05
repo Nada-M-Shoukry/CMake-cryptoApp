@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "caesar_build",
+		"source" : "D:/Linux administration Diploma/Linux_project/part2/CMake/Project/Modules/caesar_cipher"
+	}
+}
